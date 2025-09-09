@@ -1,0 +1,16 @@
+### Test Create Expense (you'll need a valid token from login)
+POST http://localhost:5000/api/expenses
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySUQiOiI2OGJjMjAxMjRiN2YxYzM3OTQ0MGE2MjQiLCJpYXQiOjE3NTcxNTk0NDMsImV4cCI6MTc1OTc1MTQ0M30.D8092jTXYfVU4KWBfF_P2hO0eL2TfsO6hYFNu34QjyQ
+
+{
+  "title": "Lunch",
+  "amount": 15.50,
+  "category": "Food",
+  "date": "2025-09-02",
+  "description": "Pizza lunch"
+}
+
+### Test Get All Expenses
+GET http://localhost:5000/api/expenses
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySUQiOiI2OGJjMjAxMjRiN2YxYzM3OTQ0MGE2MjQiLCJpYXQiOjE3NTcxNTk0NDMsImV4cCI6MTc1OTc1MTQ0M30.D8092jTXYfVU4KWBfF_P2hO0eL2TfsO6hYFNu34QjyQ   
